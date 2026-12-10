@@ -1,0 +1,12 @@
+[
+  {
+    "file": "images\\photo.png",
+    "alt_text": "A teddy bear sitting next to a laptop",
+    "caption": "A teddy bear sitting on a desk next to a laptop with a caption and a cup of coffee."
+  },
+  {
+    "file": "images\\project.png",
+    "alt_text": "A cat sitting on a table next to a mug",
+    "caption": "A kitten sitting on a table next to a coffee mug and a photo of a cat in the background."
+  }
+]
